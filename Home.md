@@ -1,13 +1,1 @@
-## English
-- [How to Add Game Controller in Kodi](en/how-add-joystick.md)
-
-## 中文
-- [Kodi 中如何添加游戏手柄](zh/zh_how-add-joystick.md)
-
-
-
-
-
-
-
-
+See https://github.com/yunnysunny/game-visuals/tree/main/docs/wiki .
